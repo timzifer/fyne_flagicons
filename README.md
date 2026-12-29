@@ -1,6 +1,10 @@
 # fyne_flagicons
 
 [![CI](https://github.com/timzifer/fyne_flagicons/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/fyne_flagicons/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/fyne_flagicons.svg)](https://pkg.go.dev/github.com/timzifer/fyne_flagicons)
+[![Release](https://img.shields.io/github/v/release/timzifer/fyne_flagicons?sort=semver)](https://github.com/timzifer/fyne_flagicons/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne_flagicons)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Country flag icons for [Fyne](https://fyne.io) apps, embedded into your binary.
 The SVGs come from [flag-icons](https://github.com/lipis/flag-icons).
